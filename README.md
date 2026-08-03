@@ -4,6 +4,8 @@
   <img src="RAGIEN_logo.png" alt="RAGIEN logo" width="520">
 </p>
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXXX.svg)](https://doi.org/10.5281/zenodo.21769502)
+
 RAGIEN contains the core source code associated with the manuscript **“Integrated Evaluation Framework for Retrieval-Augmented Generation.”** The repository includes a QA-pair generation workflow and an evaluation workflow for RAG answers.
 
 ## Associated manuscript
@@ -133,7 +135,7 @@ The same workflow is also available in `evaluation/src/eval_test.ipynb`.
 
 ## Citation
 
-Citation metadata is provided in `CITATION.cff`. A Zenodo DOI can be added to this README after the first GitHub release is archived.
+Citation metadata is provided in `CITATION.cff`. 
 
 ## License
 
