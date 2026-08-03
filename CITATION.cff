@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived release."
+title: "RAGIEN: Retrieval-Augmented Generation with Integrated Evaluation"
+type: software
+version: 1.0.0
+abstract: >-
+  Source code for the QA-pair generation and RAG answer evaluation workflows
+  described in the manuscript "Integrated Evaluation Framework for
+  Retrieval-Augmented Generation."
+authors:
+  - family-names: Hwang
+    given-names: Jung-Muk
+    affiliation: "Department of Computer Science, Kwangwoon University, Seoul 01897, Republic of Korea"
+    orcid: "https://orcid.org/0009-0008-6550-4919"
+repository-code: "https://github.com/hjmooc/ragien"
+license: MIT
+keywords:
+  - retrieval-augmented generation
+  - RAG evaluation
+  - question answering
+  - semantic similarity
+  - source grounding
