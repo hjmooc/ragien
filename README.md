@@ -133,6 +133,34 @@ The evaluator reports BLEU, ROUGE-L, WMD, BERT embedding similarity, SBERT simil
 
 The same workflow is also available in `evaluation/src/eval_test.ipynb`.
 
+
+## Evaluation Data and Reproducibility
+
+The evaluation data and reproducibility materials for the
+December 2026 manuscript revision are available in
+[`data`](data/).
+
+- `benchmark_evaluation_250.csv`: 250-QA benchmark and
+  stored evaluation scores.
+- `human_evaluation_50_all_metrics.csv`: anonymized
+  individual annotations from five annotators, majority-vote
+  labels, and automated evaluation scores for 50 RAG outputs.
+- `verify_results.py`: reproduction of the reported
+  agreement statistics from the stored evaluation results.
+
+To verify the results:
+
+```bash
+python data/revision_261207/verify_results.py
+```
+
+### Archived Releases
+
+The RAGIEN project is archived on Zenodo:
+
+https://doi.org/10.5281/zenodo.21769501
+
+
 ## Citation
 
 Citation metadata is provided in `CITATION.cff`. 
