@@ -4,7 +4,7 @@
   <img src="RAGIEN_logo.png" alt="RAGIEN logo" width="520">
 </p>
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21769502-1682D4.svg?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.21769502)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21769502-1682D4.svg?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24933481)
 
 RAGIEN contains the core source code associated with the manuscript **“Integrated Evaluation Framework for Retrieval-Augmented Generation.”** The repository includes a QA-pair generation workflow and an evaluation workflow for RAG answers.
 
